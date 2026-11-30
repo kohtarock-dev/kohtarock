@@ -4515,3 +4515,4 @@ t-Route|https://t-route.net/products/15518990926038
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-121132/
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-121148/
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-121671/
+越谷タックルアイランド・トラウト|https://www.area-island.com/?pid=194958964
