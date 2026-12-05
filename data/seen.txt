@@ -4698,3 +4698,5 @@ t-Route|https://t-route.net/products/15533933658326
 城峰釣具店|https://fishing-shop-jh.com/?pid=195070881
 城峰釣具店|https://fishing-shop-jh.com/?pid=195070877
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-123653/
+マニアックス|https://www.maniacs1091.jp/shopdetail/000000005412/all_items/page1/order/
+マニアックス|https://www.maniacs1091.jp/shopdetail/000000000137/all_items/page1/order/
