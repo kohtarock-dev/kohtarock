@@ -5073,3 +5073,5 @@ t-Route|https://t-route.net/products/8354380218582
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-130909/
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-130929/
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-131299/
+マニアックス|https://www.maniacs1091.jp/shopdetail/000000018871/all_items/page1/order/
+マニアックス|https://www.maniacs1091.jp/shopdetail/000000018870/all_items/page1/order/
