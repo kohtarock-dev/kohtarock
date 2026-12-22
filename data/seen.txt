@@ -5277,3 +5277,6 @@ t-Route|https://t-route.net/products/15589871059158
 マニアックス|https://www.maniacs1091.jp/shopdetail/000000018782/all_items/page1/order/
 マニアックス|https://www.maniacs1091.jp/shopdetail/000000017224/all_items/page1/order/
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-134018/
+プロショップトモ|https://www.proshoptomo.com/?pid=195375029
+マニアックス|https://www.maniacs1091.jp/shopdetail/000000003567/all_items/page1/order/
+マニアックス|https://www.maniacs1091.jp/shopdetail/000000014916/all_items/page1/order/
