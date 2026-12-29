@@ -5595,3 +5595,5 @@ t-Route|https://t-route.net/products/15623010123990
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-139337/
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-139353/
 タックルラウンジ|https://tackle-lounge.jp/shop/product/item-139369/
+越谷タックルアイランド・トラウト|https://www.area-island.com/?pid=195502908
+マニアックス|https://www.maniacs1091.jp/shopdetail/000000018919/all_items/page1/order/
